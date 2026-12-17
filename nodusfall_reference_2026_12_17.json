@@ -1,0 +1,171 @@
+{
+  "dataset_name": "Nodus Fall (Nodusfall) Gamescom 2026 Combat, Boss & Regulatory Reference Dataset",
+  "version": "2026.12.17",
+  "last_verified": "2026-12-17",
+  "maintainer": "NodusFallDB Editorial Team (admin@nodusfalldb.com)",
+  "source_url": "https://nodusfalldb.com/",
+  "evidence_policy_url": "https://nodusfalldb.com/editorial-policy",
+  "disclaimer": "Independent pre-release reference dataset. Not affiliated with HoYoverse / miHoYo. Demo observations and engineering estimates are explicitly separated from official confirmations.",
+  "official_status": {
+    "developer": "HoYoverse / Shanghai miHoYo Shadowfall Technology Co., Ltd.",
+    "engine": "Unreal Engine 5",
+    "release_date": "Not Announced (verified post-TGA 2026 on 2026-12-17)",
+    "launch_platform_confirmed": [
+      "PC"
+    ],
+    "unconfirmed_platforms": [
+      "PlayStation 5 (day-one unconfirmed)",
+      "Global Mobile (rollout timing unannounced)"
+    ],
+    "crossplay": "Pending official confirmation",
+    "character_gacha": "No (Official Confirmed 2026-09-23 FAQ: playable characters unlocked via gameplay, not random draws)",
+    "regulatory_milestones": [
+      {
+        "date": "2026-09-29",
+        "authority": "China NPPA",
+        "approval_no": "国新出审〔2026〕2401号",
+        "isbn": "978-7-498-17754-4",
+        "categories": [
+          "Mobile",
+          "Client (PC)"
+        ],
+        "scope_note": "Domestic Chinese publishing approval record; does not establish a global launch date."
+      },
+      {
+        "date": "2026-11",
+        "authority": "China MIIT",
+        "milestone": "Domestic website ICP filing",
+        "scope_note": "Domestic web infrastructure milestone; does not establish a global release date."
+      }
+    ]
+  },
+  "demo_archetypes_and_loadouts": [
+    {
+      "id": "divine-sorceress",
+      "archetype": "Mage",
+      "demo_loadout": "Staff Sorceress (Support / DPS)",
+      "signature_weapon_id": "wp-01",
+      "signature_weapon": "Frost Divine Scepter",
+      "observed_mechanics": [
+        "Frost projectile gauge recharge",
+        "AoE emergency team heal with startup i-frames",
+        "Glacial spikes linear barrier"
+      ],
+      "evidence_tier": "Press Demo Observation",
+      "reference_url": "https://nodusfalldb.com/characters/divine-sorceress"
+    },
+    {
+      "id": "iron-vanguard",
+      "archetype": "Warrior",
+      "demo_loadout": "Greatsword Vanguard (Tank / Stagger)",
+      "signature_weapon_id": "wp-02",
+      "signature_weapon": "Obsidian Colossus Greatsword",
+      "observed_mechanics": [
+        "Timed QTE greatsword parry",
+        "3-stage boss stagger buildup",
+        "AoE ground taunt",
+        "Colossus transformation"
+      ],
+      "evidence_tier": "Press Demo Observation",
+      "reference_url": "https://nodusfalldb.com/characters/iron-vanguard"
+    },
+    {
+      "id": "beast-ranger",
+      "archetype": "Archer",
+      "demo_loadout": "Prosthetic Archer (Ranged DPS / Weak-Spot)",
+      "signature_weapon_id": "wp-03",
+      "signature_weapon": "Mechanical Compound Recurve",
+      "observed_mechanics": [
+        "Rapid and charged bow configurations",
+        "Detonation arrow weak-spot tagging",
+        "Backflip disengage",
+        "Spirit Wolf companion pounce"
+      ],
+      "evidence_tier": "Press Demo Observation",
+      "reference_url": "https://nodusfalldb.com/characters/beast-ranger"
+    },
+    {
+      "id": "blazing-duelist",
+      "archetype": "Melee DPS (4th Demo Configuration)",
+      "demo_loadout": "Flame Duelist (Dual-Blade Melee DPS)",
+      "signature_weapon_id": "wp-04",
+      "signature_weapon": "Cinder Twin Sabers",
+      "observed_mechanics": [
+        "High-speed dual-blade combo chains",
+        "Burn stack detonation",
+        "Flash step dash through hitboxes"
+      ],
+      "evidence_tier": "Press Demo Observation",
+      "reference_url": "https://nodusfalldb.com/characters/blazing-duelist"
+    }
+  ],
+  "boss_and_mythic_fragments_registry": [
+    {
+      "id": "cleaver-fellstone",
+      "name_en": "Cleaver Fellstone",
+      "name_zh": "断木/石巨人",
+      "category": "Gamescom Demo Boss (1/3)",
+      "evidence_tier": "Press Demo Observation",
+      "key_mechanics": [
+        "Ground slam shockwaves",
+        "Terrain fissure add spawns",
+        "Interrupted mid-fight by Qiongqi aerial crash-in"
+      ],
+      "reference_url": "https://nodusfalldb.com/bosses#cleaver-fellstone"
+    },
+    {
+      "id": "qiongqi",
+      "name_en": "Qiongqi",
+      "name_zh": "穷奇",
+      "category": "Gamescom Demo Boss (2/3)",
+      "evidence_tier": "Press Demo Observation",
+      "key_mechanics": [
+        "Airborne divebombing",
+        "Severable horn weak-spot",
+        "Blood Frenzy phase with arena blood orbs requiring clearing"
+      ],
+      "reference_url": "https://nodusfalldb.com/bosses#qiongqi"
+    },
+    {
+      "id": "maldrake",
+      "name_en": "Maldrake (Blight Dragon & Knight)",
+      "name_zh": "祸兆 Maldrake（灾龙与龙骑士）",
+      "category": "Gamescom Demo Boss (3/3)",
+      "evidence_tier": "Press Demo Observation",
+      "key_mechanics": [
+        "Mounted aerial triple fireball & delayed tail slashes",
+        "Phase 2 split dual-boss combat",
+        "Phase 3 knight executes mount for empowered greatsword stance"
+      ],
+      "reference_url": "https://nodusfalldb.com/bosses#maldrake"
+    },
+    {
+      "id": "sinkmaw",
+      "name_en": "Sinkmaw (Lili)",
+      "name_zh": "狸力",
+      "category": "Official Mythic Fragments Reveal (2026-10-28)",
+      "evidence_tier": "Official Confirmed",
+      "key_mechanics": [
+        "Shan Hai Jing earth-digging boar beast that raises stone walls where it burrows"
+      ],
+      "reference_url": "https://nodusfalldb.com/bosses"
+    },
+    {
+      "id": "huapi",
+      "name_en": "Huapi (Unbear)",
+      "name_zh": "化罴",
+      "category": "Official Mythic Fragments Reveal (2026-11-25)",
+      "evidence_tier": "Official Confirmed",
+      "key_mechanics": [
+        "Armored bear-like mythological beast with iron-hard claws and molten-fissure hide"
+      ],
+      "reference_url": "https://nodusfalldb.com/bosses"
+    }
+  ],
+  "combat_system_notes": {
+    "skill_bar_slots": 5,
+    "slot_structure": "4 class skills + 1 cross-class equippable Divine Skill (Attack / Defense / Support)",
+    "builder_url": "https://nodusfalldb.com/builds/builder",
+    "specs_url": "https://nodusfalldb.com/system-requirements"
+  }
+}
